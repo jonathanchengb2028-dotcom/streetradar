@@ -1,0 +1,17 @@
+menu "StreetRadar Configuration"
+
+    config STREETRADAR_RADAR_TX_PIN
+        int "Radar UART TX GPIO"
+        range 0 39
+        default 17
+        help
+            ESP32 UART2 TX. Wire this pin to the LD2451 RX pin.
+
+    config STREETRADAR_RADAR_RX_PIN
+        int "Radar UART RX GPIO"
+        range 0 39
+        default 16
+        help
+            ESP32 UART2 RX. Wire this pin to the LD2451 TX pin.
+
+endmenu

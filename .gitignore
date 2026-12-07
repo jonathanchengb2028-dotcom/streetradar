@@ -1,0 +1,24 @@
+# ---- Rust ESP-IDF / embuild ------------------------------------------------
+hardware-rust/target/
+hardware-rust/.embuild/
+hardware-rust/sdkconfig
+hardware-rust/sdkconfig.old
+hardware-rust/Cargo.lock
+.embuild/
+
+# ---- Existing C firmware ---------------------------------------------------
+hardware/build/
+hardware/sdkconfig.old
+hardware/build-s3
+
+# ---- Clangd ----------------------------------------------------------------
+.cache/
+hardware/.cache/
+hardware-rust/.cache/
+
+# ---- OS / editor -----------------------------------------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*~
